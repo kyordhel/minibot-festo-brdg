@@ -20,6 +20,7 @@ find_package(sensor_msgs REQUIRED)
 add_executable(festo_brdg
   src/main.cpp
   src/driver.cpp
+  src/hal.cpp
   src/reply.cpp
   src/request.cpp
   src/session.cpp
